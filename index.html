@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nischal Yadav | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+    --bg-dark: #0f1113;
+    --bg-light: #1b1d20;
+    --text: #ffffff;
+    --muted: #b5b5b5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--bg-dark);
+    color: var(--text);
+    scroll-behavior: smooth;
+   
+}
+
+nav {
+    display: flex;
+    position: fixed;
+    width: 200%;
+    height: 15%;
+    top: 0;
+    z-index: 10;
+    background: rgba(15,17,19,.9);
+    
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    padding: 20px 10%;
+    padding-top: 40px;
+    list-style: none;
+    
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 20px;
+    transition: .3s;
+}
+
+nav a.active,
+nav a:hover {
+    color: #fff;
+}
+
+section {
+    padding: 0px 10%;
+}
+
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, rgba(0,0,0,.9), rgba(250, 248, 248, 0)),
+    url("vIFi1uQpSgWmROog3m_Z4w.webp") center/cover;
+}
+
+.hero h1 {
+    font-size: 82px;
+    line-height: 1;
+}
+
+.hero span {
+    display: block;
+    font-weight: 300;
+}
+
+.hero p {
+    margin: 15px 0 30px;
+    color: var(--muted);
+}
+
+.hero button {
+    padding: 15px 30px;
+    border-radius: 25px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    font-size: 14px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.hero button:hover {
+    background: rgb(255, 255, 255);
+    color: black;
+}
+
+
+.about {
+    background: var(--bg-light);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+    align-items: center;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+    font-size: 60px;
+    
+}
+
+.about p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 6px;
+  filter:
+    drop-shadow(0 0 8px #fff)
+    drop-shadow(0 0 16px #fff)
+    drop-shadow(0 0 30px #fff);
+}
+
+    
+
+
+
+
+.item {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 30px;
+    color: var(--muted);
+    font-size: 12px;
+    height: 300px;
+}
+
+@media(max-width:900px) {
+    .about, .resume {
+        grid-template-columns: 1fr;
+    }
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+    
+
+   .icons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 20px;
+      padding: 100px 10%;
+    }
+
+    .icons img {
+      width: 130px;
+      height: auto;
+        filter:
+    drop-shadow(0 0 8px #ffffff)
+    drop-shadow(0 0 16px #d8f643)
+    drop-shadow(0 0 30px #ffffff);
+    }
+
+    #chess {
+        padding: 10px;
+            background: var(--bg-light);
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    
+    align-items: center;
+    }
+
+    #chess img {
+        width: 700px;
+        transform: rotate(25deg);
+    }
+
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#home" class="nav-link active">Home</a></li>
+<li><a href="#about" class="nav-link">About</a></li>
+<li><a href="#resume" class="nav-link">Resume</a></li>
+<li><a href="#resume" class="nav-link">Contact</a></li>
+</ul>
+</nav>
+
+
+<section id="home" class="hero">
+<div>
+<h1><span>NISCHAL</span>YADAV</h1>
+<p>I’m a vibe-focused front-end developer who builds clean, interactive, and <br>visually smooth web experiences. I care about design feel just as much as code logic. <br> If it looks right and feels right, I’m winning.</p>
+<button onclick="scrollToSection('resume')">Resume</button>
+<button onclick="scrollToSection('about')">About</button>
+</div>
+
+</section>
+
+
+<section id="about" class="about">
+<div>
+<h2>Adout</h2>
+<p>
+My name is Nischal Yadav, I am 15 years old, and I come from India, specifically the city of Indore, which is known for its culture, food, and growing tech vibe. I am a curious and motivated student who enjoys learning new things, especially in the field of technology and web development. From a young age, I have been interested in how websites work, how designs come together, and how code can turn ideas into real, usable products. I like experimenting with HTML, CSS, and JavaScript, and I’m constantly trying to improve my skills by building small projects and exploring modern design trends. Along with technical skills, I believe in learning discipline, consistency, and time management because they are essential for long-term success. I am focused on balancing my academics with my passion for coding, and I aim to grow step by step, gaining knowledge and experience that will help me build a strong future in the tech world.
+</p>
+</div>
+<img src="my_img-removebg-preview.png" alt="" srcset="">
+</section>
+
+<section id="chess" style="background-color: #e4e5ec;">
+<img src="pngtree-black-king-chess-piece-with-glossy-finish-for-board-game-strategy-png-image_15870397.png" alt="" srcset="">
+<div>
+    <h1 style="font-size: 100px; color: #ffffff; filter:
+    drop-shadow(0 0 8px #201f1f)
+    drop-shadow(0 0 16px #4c4d48)"> SEEM DUMBER THAN YOUR TARGET</h1>
+</div>
+</section>
+
+
+<section id="resume">
+<div class="resume">
+  
+  <div class="icons">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+  </div>
+
+</div>
+
+</section>
+
+<footer>
+2025 Nischal Yadav — Portfolio Website
+
+</footer>
+
+<script>
+
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+
+
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll(".nav-link");
+const skillBars = document.querySelectorAll(".bar span");
+
+window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(sec => {
+        const top = window.scrollY;
+        if (top >= sec.offsetTop - 150) {
+            current = sec.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+    });
+
+    
+    const resume = document.getElementById("resume");
+    if (window.scrollY >= resume.offsetTop - 300) {
+        skillBars.forEach(bar => {
+            bar.style.width = bar.dataset.width;
+        });
+    }
+});
+</script>
+
+</body>
+</html>
